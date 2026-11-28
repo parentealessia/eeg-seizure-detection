@@ -1,0 +1,17 @@
+# dati EEG e risultati intermedi: si scaricano/rigenerano dai notebook
+*.edf
+*.npy
+*.parquet
+*.pt
+chbmit/
+finestre/
+data/
+
+# Python e Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.Rhistory
